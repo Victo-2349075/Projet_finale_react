@@ -1,0 +1,22 @@
+{
+  "login.titre": "Bienvenue !",
+  "login.soustitre": "Connectez-vous pour continuer.",
+  "login.email.label": "Adresse e-mail",
+  "login.password.label": "Mot de passe",
+  "login.button": "Se connecter",
+  "login.error": "Login incorrect",
+
+  "menu.users": "Liste des utilisateurs",
+  "menu.logout": "Se déconnecter",
+
+  "sport.titre": "Sports",
+  "sport.add": "Ajouter un sport",
+  "sport.edit": "Modifier",
+  "sport.delete.confirm": "Êtes-vous sûr de vouloir supprimer {nom} ?",
+
+  "sport.count": "{count, plural, =0 {Aucun sport} one {1 sport} other {{count} sports}}",
+
+  "form.cancel": "Annuler",
+  "form.save": "Enregistrer",
+  "form.error.required": "Tous les champs obligatoires doivent être remplis"
+}
